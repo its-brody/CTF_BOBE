@@ -1,0 +1,13 @@
+execute if score $prebuilt_base_red_ID BCTF_setup matches 0 run tellraw @a [{text:"RED: None",color:"red",type:"text"}]
+execute if score $prebuilt_base_red_ID BCTF_setup matches 1 run tellraw @a [{text:"RED: Stonehearth (by PizzaBombz_YT)",color:"red",type:"text"}]
+execute if score $prebuilt_base_red_ID BCTF_setup matches 2 run tellraw @a [{text:"RED: Wutherwatch (by Puppetual)",color:"red",type:"text"}]
+execute if score $prebuilt_base_red_ID BCTF_setup matches 3 run tellraw @a [{text:"RED: The Two Towers (by Tobiko13)",color:"red",type:"text"}]
+execute if score $prebuilt_base_red_ID BCTF_setup matches 4 run tellraw @a [{text:"RED: Hillshire (by LordMaximus05)",color:"red",type:"text"}]
+#execute if score $prebuilt_base_red_ID BCTF_setup matches 5 run tellraw @a [{"text":"RED: Base5","color":"red"}]
+
+execute if score $prebuilt_base_blue_ID BCTF_setup matches 0 run tellraw @a [{text:"BLUE: None",color:"blue",type:"text"}]
+execute if score $prebuilt_base_blue_ID BCTF_setup matches 1 run tellraw @a [{text:"BLUE: Stonehearth (by PizzaBombz_YT)",color:"blue",type:"text"}]
+execute if score $prebuilt_base_blue_ID BCTF_setup matches 2 run tellraw @a [{text:"BLUE: Wutherwatch (by Puppetual)",color:"blue",type:"text"}]
+execute if score $prebuilt_base_blue_ID BCTF_setup matches 3 run tellraw @a [{text:"BLUE: The Two Towers (by Tobiko13)",color:"blue",type:"text"}]
+execute if score $prebuilt_base_blue_ID BCTF_setup matches 4 run tellraw @a [{text:"BLUE: Hillshire (by LordMaximus05)",color:"blue",type:"text"}]
+#execute if score $prebuilt_base_blue_ID BCTF_setup matches 5 run tellraw @a [{"text":"BLUE: Base5","color":"blue"}]

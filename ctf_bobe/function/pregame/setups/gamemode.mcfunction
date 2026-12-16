@@ -1,0 +1,5 @@
+tellraw @s ["\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"]
+tellraw @s ["","\n",{text:"Setup 1/",color:"gold",type:"text"},{score:{name:"$total_setup",objective:"BCTF_setup"},color:"gold",type:"score"},"\n","\n",{text:"Is this an Adventure or Survival Mode Game?",color:"gray",type:"text"},"\n","  ",{text:"[Adventure]",color:"#A1D3A1",click_event:{action:"run_command",command:"/trigger BCTF_setup set 1001"},hover_event:{action:"show_text",value:[{text:"Adventure mode and CAN'T break blocks.",color:"gray",type:"text"}]},type:"text"},"     ",{text:"[Survival]",color:"#76D576",click_event:{action:"run_command",command:"/trigger BCTF_setup set 1002"},hover_event:{action:"show_text",value:[{text:"Survival mode and CAN break blocks.",color:"gray",type:"text"}]},type:"text"},"\n"]
+
+# set what prompt is active
+scoreboard players set $current_prompt BCTF_setup 1

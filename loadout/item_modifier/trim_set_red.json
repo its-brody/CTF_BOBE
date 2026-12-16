@@ -1,0 +1,16 @@
+[
+    {
+        "function": "minecraft:set_components",
+        "components": {
+            "minecraft:trim": {
+                "material": "minecraft:redstone",
+                "pattern": "minecraft:tide"
+            },
+            "minecraft:tooltip_display": {
+                "hidden_components": [
+                    "minecraft:trim"
+                ]
+            }
+        }
+    }
+]

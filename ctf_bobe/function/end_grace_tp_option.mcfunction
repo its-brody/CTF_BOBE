@@ -1,0 +1,1 @@
+scoreboard players reset * TP_2_Base

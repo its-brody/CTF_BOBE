@@ -1,0 +1,10 @@
+execute if entity @e[type=minecraft:armor_stand,distance=49..49.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 49
+execute if entity @e[type=minecraft:armor_stand,distance=48..48.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 48
+execute if entity @e[type=minecraft:armor_stand,distance=47..47.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 47
+execute if entity @e[type=minecraft:armor_stand,distance=46..46.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 46
+execute if entity @e[type=minecraft:armor_stand,distance=45..45.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 45
+execute if entity @e[type=minecraft:armor_stand,distance=44..44.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 44
+execute if entity @e[type=minecraft:armor_stand,distance=43..43.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 43
+execute if entity @e[type=minecraft:armor_stand,distance=42..42.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 42
+execute if entity @e[type=minecraft:armor_stand,distance=41..41.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 41
+execute if entity @e[type=minecraft:armor_stand,distance=40..40.9,tag=DroppedRedFlag] run scoreboard players set @s flag_distance 40
